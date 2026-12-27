@@ -20,6 +20,7 @@ SURFACE, INK, INK_2, MUTED, BASELINE = "#fcfcfb", "#0b0b0b", "#52514e", "#898781
 S1, S2, GOOD, CRITICAL = "#2a78d6", "#eb6834", "#0ca30c", "#d03b3b"
 
 LABELS = {"mineru-basic": "MinerU (CPU tier)", "marker-fast": "marker fast", "docling": "docling",
+          "docling-rs": "docling.rs",
           "marker-fast-no-ocr": "marker, no OCR", "liteparse": "liteparse",
           "liteparse-no-ocr": "liteparse, no OCR", "unstructured-hi-res": "unstructured hi_res",
           "pymupdf4llm": "pymupdf4llm", "markitdown": "markitdown"}
@@ -83,6 +84,7 @@ def speed_chart():
             fontweight="bold", va="top")
     nudge = {"liteparse-no-ocr": (8, -12), "liteparse": (-8, 8), "marker-fast-no-ocr": (8, 4),
              "pymupdf4llm": (8, -12), "markitdown": (8, -4), "docling": (-8, 8),
+             "docling-rs": (8, 4),
              "unstructured-hi-res": (8, -12), "mineru-basic": (-8, 8), "marker-fast": (-8, 8)}
     for k in scores:
         x, y = speed[k]["median_s"], scores[k]["score"]

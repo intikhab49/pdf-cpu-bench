@@ -18,6 +18,7 @@ MONO = "ui-monospace,SFMono-Regular,Menlo,monospace"
 SANS = "-apple-system,Segoe UI,Helvetica,sans-serif"
 
 LABELS = {"mineru-basic": "mineru (CPU tier)", "marker-fast": "marker fast", "docling": "docling",
+          "docling-rs": "docling.rs",
           "marker-fast-no-ocr": "marker, no OCR", "liteparse": "liteparse",
           "liteparse-no-ocr": "liteparse, no OCR", "unstructured-hi-res": "unstructured",
           "pymupdf4llm": "pymupdf4llm", "markitdown": "markitdown"}

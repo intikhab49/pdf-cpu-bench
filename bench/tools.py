@@ -64,6 +64,16 @@ def docling(mode):
     return lambda path: converter.convert(path).document.export_to_markdown()
 
 
+def docling_rs(mode):
+    # docling.rs: a Rust port of docling (ONNX Runtime, no PyTorch) with docling's Python API
+    import docling_rs as drs
+
+    # its documented one-time model setup; already-present files are skipped
+    drs.download_models()
+    converter = drs.DocumentConverter()
+    return lambda path: converter.convert(path).document.export_to_markdown()
+
+
 def mineru(mode):
     # tier "basic" is MinerU 4's ONNX, CPU-capable tier. Default: the in-process Python API, so
     # models stay loaded across pages like every other tool here. "<tier>-cli" runs the stateless
